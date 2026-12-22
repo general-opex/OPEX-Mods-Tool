@@ -1,5 +1,15 @@
 ## 📋 Changelog
 
+### V2.1 Stable
+
+⬇️ Updated download menu
+The download menu now matches the new OPEX website. Mods are downloaded directly from opex-sound-mod.com:
+
+OPEX Overhaul 2.1.1 Spectre 35
+Crew Pack FR, US, DE
+New: Crew Pack RU
+New: Historical Musics Mod
+
  ### V2.0 Stable
 
 ▶ Launch War Thunder
